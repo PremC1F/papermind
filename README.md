@@ -119,9 +119,6 @@ papermind/
 - Streamlit
 - OpenAI API or SentenceTransformers
 - FAISS
-- PyPDF
-
-See `requirements.txt` for complete list.
 
 ## Development
 
